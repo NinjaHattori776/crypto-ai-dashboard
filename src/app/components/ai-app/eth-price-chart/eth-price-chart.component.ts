@@ -1,0 +1,118 @@
+import { Component, OnInit, ViewChild } from '@angular/core';
+import {
+  ApexAxisChartSeries,
+  ApexChart,
+  ChartComponent,
+  ApexDataLabels,
+  ApexPlotOptions,
+  ApexYAxis,
+  ApexLegend,
+  ApexStroke,
+  ApexXAxis,
+  ApexFill,
+  ApexTooltip
+} from 'ng-apexcharts';
+
+export type ChartOptions = {
+  series: ApexAxisChartSeries;
+  chart: ApexChart;
+  dataLabels: ApexDataLabels;
+  plotOptions: ApexPlotOptions;
+  yaxis: ApexYAxis;
+  xaxis: ApexXAxis;
+  fill: ApexFill;
+  tooltip: ApexTooltip;
+  stroke: ApexStroke;
+  legend: ApexLegend;
+  colors: any;
+};
+
+@Component({
+  selector: 'app-eth-price-chart',
+  templateUrl: './eth-price-chart.component.html',
+  styleUrls: ['./eth-price-chart.component.css']
+})
+export class EthPriceChartComponent implements OnInit {
+  @ViewChild('chart') chart: ChartComponent;
+  public chartOptions: Partial<ChartOptions>;
+
+  constructor() {
+    this.chartOptions = {
+      colors: ['#2E93fA', '#66DA26', '#546E7A'],
+      series: [
+        {
+          name: 'Net Profit',
+          data: [0, 5, 10, 25, 41, 58, 63, 60, 66],
+        },
+        {
+          name: 'Revenue',
+          data: [76, 85, 101, 98, 87, 105, 91, 114, 94]
+        },
+        {
+          name: 'Free Cash Flow',
+          data: [35, 41, 36, 50, 60, 68, 72, 87, 90]
+        }
+      ],
+      chart: {
+        type: 'bar',
+        height: 350,
+        toolbar: {
+          show: false,
+        }
+      },
+      plotOptions: {
+        bar: {
+          horizontal: false,
+          columnWidth: '55%'
+        }
+      },
+      dataLabels: {
+        enabled: false
+      },
+      stroke: {
+        show: true,
+        width: 2,
+        colors: ['transparent']
+      },
+      xaxis: {
+        categories: [
+          'Feb',
+          'Mar',
+          'Apr',
+          'May',
+          'Jun',
+          'Jul',
+          'Aug',
+          'Sep',
+          'Oct'
+        ]
+      },
+      yaxis: {
+        title: {
+          text: '₿ (BTC)'
+        }
+      },
+      fill: {
+        opacity: 1
+      },
+      tooltip: {
+        y: {
+          formatter: (val) => {
+            return '₿ ' + val + ' BTC';
+          }
+        }
+      },
+      legend: {
+        show: false,
+        showForSingleSeries: false,
+        showForNullSeries: false,
+        showForZeroSeries: false,
+        position: 'right',
+        horizontalAlign: 'right',
+        floating: false,
+      },
+    };
+  }
+  ngOnInit(): void {
+  }
+}

@@ -1,0 +1,147 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* You can add global styles to this file, and also import other style files */
+html {
+  scroll-behavior: smooth;
+}
+
+
+.btn-app {
+  background: #3177f9;
+  padding: 8px 30px !important;
+  border-radius: 7px;
+  color: white;
+}
+
+.btn-app:hover {
+  text-decoration: none;
+  color: white;
+}
+
+.nav-font {
+  font-size: 20px;
+  font-weight: 300;
+}
+
+.light-blue {
+  color: #51aefc;
+}
+
+.color-grey {
+  color: #9aa1b6;
+}
+
+
+.btn-border {
+  color: white;
+  border: 1px solid #3177f9;
+  padding: 8px 30px !important;
+  border-radius: 7px;
+}
+
+.btn-border:hover {
+  background-color: #3177f9;
+  color: white;
+  text-decoration: none;
+}
+
+.self-circle {
+  color: #195bed;
+  background: white;
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 26px;
+  border-radius: 50%;
+}
+
+.self-circle:hover {
+  text-decoration: none;
+}
+
+.self-anchor {
+  color: #5da9e4;
+  text-decoration: revert;
+}
+
+.tick-height {
+  height: 25px;
+}
+
+.share-box {
+  color: #16182c;
+  background: white;
+  padding: 40px;
+  font-size: 65px;
+  border-radius: 5px;
+}
+
+.foot-anchor {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.brand-text {
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml, %3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(255, 255, 255, 0.5)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.cr-p{
+  cursor: pointer;
+}
+
+.brand-text:hover {
+  text-decoration: none;
+}
+
+.font-weight-bold {
+  font-size: bold;
+}
+
+.self-width {
+  width: 50%;
+}
+
+.height-20 {
+  height: 20px;
+}
+
+.text-green {
+  background-color: #0CCA1B;
+  padding: 5px;
+  border-radius: 7px;
+}
+
+.text-green i {
+  font-size: 20px;
+  color: white;
+  margin-left: 1px;
+}
+a:hover {
+  text-decoration: none !important;
+}
+@media(max-width: 768.98px) {
+  .self-circle {
+    padding: 5px 15px;
+  }
+
+  .share-box {
+    padding: 25px;
+    font-size: 40px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .self-width {
+    width: unset;
+  }
+}
+.cr-p{
+  cursor: pointer;
+}

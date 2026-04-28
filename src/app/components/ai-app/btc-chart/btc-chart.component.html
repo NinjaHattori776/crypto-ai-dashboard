@@ -1,0 +1,23 @@
+<div class="row">
+  <div class="col-12">
+    <div class="text-black text-center">
+      <h2>BTC Sentiment</h2>
+    </div>
+    <div class="btn-left mt-4 ">
+      <a class="text-white btn-app cr-p mr-1 custom-padding" (click)="updateOptions( '1m' )"
+        [class.active]="activeOptionButton=='1m'">1 minutes</a>
+      <a class="text-white btn-app cr-p mr-1 custom-padding" (click)="updateOptions( '6m' )"
+        [class.active]="activeOptionButton=='6m'">30 minutes</a>
+      <a class="text-white btn-app cr-p mr-1 custom-padding" (click)="updateOptions( '1y' )"
+        [class.active]="activeOptionButton=='1y'">1 Hours</a>
+      <a class="text-white btn-app cr-p custom-padding" #allBtc (click)="updateOptions( 'all' )"
+        [class.active]="activeOptionButton=='all'">All Time</a>
+    </div>
+    <div class="mt-3">
+      <apx-chart #chart [series]="chartOptions.series" [chart]="chartOptions.chart" [colors]="chartOptions.colors"
+        [yaxis]="chartOptions.yaxis" [dataLabels]="chartOptions.dataLabels" [markers]="chartOptions.markers"
+        [stroke]="chartOptions.stroke" [grid]="chartOptions['grid']" [xaxis]="chartOptions.xaxis"
+        [tooltip]="chartOptions.tooltip" [annotations]="chartOptions.annotations"></apx-chart>
+    </div>
+  </div>
+</div>

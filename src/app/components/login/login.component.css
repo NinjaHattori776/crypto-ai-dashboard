@@ -1,0 +1,65 @@
+.self-width {
+  width: 50%;
+}
+.btn-border {
+  color: white;
+  border: 1px solid #3177f9;
+  padding: 8px 30px !important;
+  border-radius: 7px;
+}
+
+.btn-border:hover {
+  background-color: #3177f9;
+  color: white;
+  text-decoration: none;
+}
+
+@media(max-width: 768.98px) {
+  .self-circle {
+    padding: 5px 15px;
+  }
+
+  .share-box {
+    padding: 25px;
+    font-size: 40px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .self-width {
+    width: unset;
+  }
+}
+.nav-font {
+  font-size: 20px;
+  font-weight: 300;
+}
+input.ng-touched.ng-invalid {
+  border: 1.75px solid red !important;
+}
+
+
+select.ng-touched.ng-invalid {
+  border: 1.75px solid red !important;
+}
+
+textarea.ng-touched.ng-invalid {
+  border: 1.75px solid red !important;
+}
+
+.validation-error {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  color: red !important;
+}
+
+.error-color {
+  font-weight: 600 !important;
+  color: red !important;
+}
+
+.custom-error {
+  border: 1.75px solid red !important;
+}

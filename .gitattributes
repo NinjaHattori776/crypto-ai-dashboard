@@ -1,0 +1,3 @@
+# Ensure TypeScript shows as the primary language on GitHub
+*.json linguist-detectable=false
+*.md linguist-detectable=false
